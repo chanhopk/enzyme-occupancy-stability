@@ -1,0 +1,18 @@
+{
+  "challenge_module": "caps_modal",
+  "solution_module": "CyclicDualPhos.CapsModal",
+  "theorem_names": [
+    "CyclicDualPhos.Modal.normalized_bound",
+    "CyclicDualPhos.Modal.negative_witness"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/opt/lean/bin/nanoda_bin"
+    ]
+  }
+}

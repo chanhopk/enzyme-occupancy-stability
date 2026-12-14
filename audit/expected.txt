@@ -1,0 +1,15 @@
+CyclicDualPhos.Build.cap_alternative
+CyclicDualPhos.Build.close_gain
+CyclicDualPhos.Build.mass_action_port
+CyclicDualPhos.Build.tail_closure
+CyclicDualPhos.Build.triple_gain
+CyclicDualPhos.Caps.caps_decision
+CyclicDualPhos.Caps.caps_examples
+CyclicDualPhos.Caps.caps_frequency
+CyclicDualPhos.Caps.caps_strict_gain
+CyclicDualPhos.Energy.finite_exclusion
+CyclicDualPhos.Energy.group_energy
+CyclicDualPhos.Energy.no_closed_mode
+CyclicDualPhos.Energy.no_zero_mode
+CyclicDualPhos.Modal.negative_witness
+CyclicDualPhos.Modal.normalized_bound

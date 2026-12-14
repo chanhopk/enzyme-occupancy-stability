@@ -1,0 +1,18 @@
+{
+  "challenge_module": "caps_frequency",
+  "solution_module": "CyclicDualPhos.CapsFrequency",
+  "theorem_names": [
+    "CyclicDualPhos.Caps.caps_frequency",
+    "CyclicDualPhos.Caps.caps_strict_gain"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/opt/lean/bin/nanoda_bin"
+    ]
+  }
+}

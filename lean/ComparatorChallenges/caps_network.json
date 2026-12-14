@@ -1,0 +1,18 @@
+{
+  "challenge_module": "caps_network",
+  "solution_module": "CyclicDualPhos.CapsNetwork",
+  "theorem_names": [
+    "CyclicDualPhos.Energy.no_zero_mode",
+    "CyclicDualPhos.Energy.no_closed_mode"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/opt/lean/bin/nanoda_bin"
+    ]
+  }
+}

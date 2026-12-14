@@ -1,0 +1,97 @@
+{
+  "format": "lab-axioms-report/v1",
+  "pass": true,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "expected_count": 15,
+  "found_count": 15,
+  "missing": [],
+  "unexpected": [],
+  "duplicates": [],
+  "forbidden": {},
+  "axiom_sets": {
+    "Classical.choice, Quot.sound, propext": 15
+  },
+  "declarations": {
+    "CyclicDualPhos.Build.cap_alternative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Build.close_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Build.mass_action_port": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Build.tail_closure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Build.triple_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Caps.caps_decision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Caps.caps_examples": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Caps.caps_frequency": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Caps.caps_strict_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Energy.finite_exclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Energy.group_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Energy.no_closed_mode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Energy.no_zero_mode": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Modal.negative_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CyclicDualPhos.Modal.normalized_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "input_sha256": "831d73310e647467d1d051cd25f56b43d244cd62a8e4cea21d6cbcc450dd1a2a",
+  "violations": []
+}

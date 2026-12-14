@@ -1,0 +1,18 @@
+{
+  "challenge_module": "caps_energy",
+  "solution_module": "CyclicDualPhos.CapsEnergy",
+  "theorem_names": [
+    "CyclicDualPhos.Energy.group_energy",
+    "CyclicDualPhos.Energy.finite_exclusion"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/opt/lean/bin/nanoda_bin"
+    ]
+  }
+}

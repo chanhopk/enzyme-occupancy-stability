@@ -1,0 +1,54 @@
+version: v0.4
+project:
+  name: CyclicDualPhos
+  description: The two-bound stability alternative in flux coordinates. The correspondence
+    between reactions and the flux coordinates is explained in the article. No experimental
+    validation is claimed.
+  authors:
+  - Chan Ho Park
+  license: MIT
+sources:
+- title: Enzyme occupancy and catalytic rate variation in the linear stability of
+    substrate cycles
+  authors:
+  - Chan Ho Park
+  type: article
+  location: Theorem 1
+  relationship: formalizes
+classification:
+  arxiv:
+  - math.DS
+  - q-bio.MN
+  msc2020:
+  - 92C45
+  - 34D20
+status:
+  scope: The two-bound stability alternative in flux coordinates. The correspondence
+    between reactions and the flux coordinates is explained in the article. No experimental
+    validation is claimed.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+  - description: The two-bound stability alternative in flux coordinates.
+    declaration: CyclicDualPhos.Build.cap_alternative
+    file: lean/CyclicDualPhos/CapsTheorem.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: lean/ComparatorChallenges/caps_theorem.json
+automation:
+  methods:
+  - method: agent
+    framework: Human-directed AI-assisted formalization
+review:
+  status: self-assessed
+alignment:
+  namespaces:
+  - CyclicDualPhos
+  statements:
+  - source: Theorem 1
+    lean: CyclicDualPhos.Build.cap_alternative
+    module: CyclicDualPhos.CapsTheorem
+    status: proved

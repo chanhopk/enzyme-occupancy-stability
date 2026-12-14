@@ -1,0 +1,17 @@
+{
+  "challenge_module": "caps_tail",
+  "solution_module": "CyclicDualPhos.CapsTail",
+  "theorem_names": [
+    "CyclicDualPhos.Build.tail_closure"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/opt/lean/bin/nanoda_bin"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "challenge_module": "caps_decision",
+  "solution_module": "CyclicDualPhos.CapsDecision",
+  "theorem_names": ["CyclicDualPhos.Caps.caps_decision", "CyclicDualPhos.Caps.caps_examples"],
+  "permitted_axioms": ["propext","Classical.choice","Quot.sound"],
+  "external_kernels": {"nanoda":["/opt/lean/bin/nanoda_bin"]}
+}

@@ -1,0 +1,17 @@
+{
+  "challenge_module": "caps_gain",
+  "solution_module": "CyclicDualPhos.CapsGain",
+  "theorem_names": [
+    "CyclicDualPhos.Build.triple_gain"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "/opt/lean/bin/nanoda_bin"
+    ]
+  }
+}

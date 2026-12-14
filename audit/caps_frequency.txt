@@ -1,0 +1,9 @@
+Docker server 29.5.2 (linux/aarch64)
+Replay image sha256:a05c0edd3852871a6b1625f42c5b0b823b9d1271aaa8550b0d8e4510a80f34aa
+Cached solution source matches its Lake trace (cfa20f79e0af891f)
+2b3b9697f426601d9086bdcf493a2e0b4ebba7ad1e433c6dfac44017e9472396  comparator.json
+3cf30c64383d361b143552743d908e8a7e5822b6a00c3bd9fe1c81b904373faf  challenge.ndjson
+b2d0ebb62e57371c7acd9c3fdeb04b7d2382a1b124fdb66a882fb932268f3920  solution.ndjson
+nanoda kernel accepts the solution
+Lean default kernel accepts the solution
+Your solution is okay!
